@@ -1,0 +1,11 @@
+# Configuração local de ferramentas / editor
+.claude/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.log
+_*.py
